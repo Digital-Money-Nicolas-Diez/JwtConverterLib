@@ -1,4 +1,4 @@
-package org.digitalmoney.security;
+package org.digitalmoney.jwt;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Import;

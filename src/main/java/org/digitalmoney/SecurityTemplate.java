@@ -1,5 +1,6 @@
-package org.digitalmoney.security;
+package org.digitalmoney;
 
+import org.digitalmoney.jwt.JwtAuthConverter;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;

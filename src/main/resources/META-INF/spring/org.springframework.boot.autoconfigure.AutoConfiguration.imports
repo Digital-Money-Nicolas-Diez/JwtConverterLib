@@ -1,1 +1,2 @@
-org.digitalmoney.security.JwtConverterAutoConfiguration
+org.digitalmoney.jwt.JwtConverterAutoConfiguration
+org.digitalmoney.web.WebMvcConfig
